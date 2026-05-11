@@ -1,0 +1,9 @@
+numpy
+pandas
+requests
+scikit-learn
+scipy
+streamlit
+plotly
+torch
+tqdm

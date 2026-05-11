@@ -1,0 +1,103 @@
+{
+  "name": "Anime Recommender Neobrutalism Tokens",
+  "colors": {
+    "bg.canvas": "#FFE66D",
+    "bg.panel": "#2EC4B6",
+    "bg.card": "#F7F7FF",
+    "bg.sidebar": "#FF9F1C",
+    "bg.metric": "#CBF3F0",
+    "accent.pink": "#FF5D8F",
+    "text.primary": "#0B0B0B",
+    "text.secondary": "#222222",
+    "border.primary": "#0B0B0B",
+    "white": "#FFFFFF"
+  },
+  "typography": {
+    "font.heading": "Space Grotesk",
+    "font.body": "IBM Plex Mono",
+    "size.hero": 32,
+    "size.section": 18,
+    "size.cardTitle": 16,
+    "size.body": 14,
+    "size.caption": 12,
+    "weight.medium": 500,
+    "weight.bold": 700
+  },
+  "radius": {
+    "none": 0
+  },
+  "borders": {
+    "thick": 4,
+    "regular": 3,
+    "thin": 2
+  },
+  "shadows": {
+    "hero": {
+      "x": 10,
+      "y": 10,
+      "blur": 0,
+      "spread": 0,
+      "color": "#0B0B0B"
+    },
+    "card": {
+      "x": 7,
+      "y": 7,
+      "blur": 0,
+      "spread": 0,
+      "color": "#0B0B0B"
+    },
+    "input": {
+      "x": 5,
+      "y": 5,
+      "blur": 0,
+      "spread": 0,
+      "color": "#0B0B0B"
+    }
+  },
+  "spacing": {
+    "xs": 4,
+    "sm": 8,
+    "md": 12,
+    "lg": 16,
+    "xl": 24
+  },
+  "components": {
+    "heroPanel": {
+      "fill": "bg.panel",
+      "stroke": "border.primary",
+      "strokeWidth": 4,
+      "shadow": "hero",
+      "padding": 20
+    },
+    "retroCard": {
+      "fill": "bg.card",
+      "stroke": "border.primary",
+      "strokeWidth": 3,
+      "shadow": "card",
+      "padding": 14
+    },
+    "chip": {
+      "fill": "accent.pink",
+      "stroke": "border.primary",
+      "strokeWidth": 2,
+      "radius": 0,
+      "paddingHorizontal": 8,
+      "paddingVertical": 2
+    },
+    "metricTile": {
+      "fill": "bg.metric",
+      "stroke": "border.primary",
+      "strokeWidth": 3,
+      "shadow": "input",
+      "padding": 8
+    },
+    "inputSelect": {
+      "fill": "white",
+      "stroke": "border.primary",
+      "strokeWidth": 3,
+      "shadow": "input",
+      "radius": 0,
+      "height": 44
+    }
+  }
+}
